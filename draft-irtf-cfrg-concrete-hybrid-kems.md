@@ -299,8 +299,21 @@ The following functions for the Curve25519 nominal group are defined:
   returning the seed.
 
 `ElementToSharedSecret(p) -> ss`:
-: Implemented by the identity function,
-  i.e., by outputting P.
+: Implemented by the identity function, i.e., by outputting `p`.  It MUST
+  NOT check for or reject the all-zero value.
+
+X25519 outputs the all-zero value exactly when the input u-coordinate encodes
+a point of small order on Curve25519 or its twist.  {{!RFC7748}} permits an
+implementation to check for this output and abort; this group does not.  The
+all-zero output is passed to the KDF like any other shared secret, so
+decapsulation of such a ciphertext returns a shared secret and does not raise
+an error.  This matches {{XWING-SPEC}}, so MLKEM768-X25519 and X-Wing produce
+the same result on every input.  An implementation whose X25519 library aborts
+on an all-zero output MUST disable that check.
+
+Rejecting the all-zero output would add no security here.  Whoever chooses a
+small-order input could instead choose an input whose Diffie-Hellman output
+they already know, and the post-quantum shared secret still enters the KDF.
 
 The following constants are also defined.
 
