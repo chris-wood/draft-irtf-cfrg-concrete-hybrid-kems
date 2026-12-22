@@ -202,12 +202,17 @@ function in {{SEC1}}.  Scalars are represented as integers in big-endian byte
 order.  The generator `g` is the standard base point defined in Section 3.2.1 of
 {{SP800-186}}.
 
-The Nominal Group algorithms are the same for both groups:
+The Nominal Group algorithms are the same for both groups.  The constants
+`Nseed`, `Nscalar`, `Nelem`, and `Nss` used below are those of the nominal group
+interface in {{HYBRID-KEMS}}: the lengths in bytes of a seed, a scalar, an
+encoded group element, and a shared secret.
 
 `Exp(p, x) -> q`:
 : This function computes scalar multiplication between the
   input element (or point) `p` and the scalar `x`, according to the group law
-  for the curve specified in {{SP800-186}}.
+  for the curve specified in {{SP800-186}}.  It MUST raise an error if `p` is
+  not the uncompressed encoding of a point on the curve, including an encoding
+  of the point at infinity.  This check depends only on public values.
 
 `RandomScalar(seed) -> k`:
 : Implemented using rejection sampling from a seed,
@@ -520,14 +525,38 @@ The Security Considerations section in generic hybrid KEM framework lays out the
 requirements for component algorithms in order for a hybrid KEM constructed
 according to the framework to be secure {{HYBRID-KEMS}}.  In brief:
 
-* A nominal group needs to be one in which the Strong Diffie-Hellman problem is
-  hard.
-* A KEM need to be IND-CCA secure.
+* A nominal group needs the strong Diffie-Hellman problem over shared-secret
+  encodings to be hard.  For P-256 and P-384, `ElementToSharedSecret` outputs
+  the x-coordinate, which has at most two preimages that can be computed from
+  the curve equation.  For X25519, it is the identity on u-coordinates.  By the
+  reduction in {{HYBRID-KEMS}}, the encoded problem is then as hard as the
+  strong Diffie-Hellman problem in these groups.
+* A KEM needs to be IND-CCA secure.
 * When the C2PRI combiner is used (as it is here), the PQ KEM also needs to
   satisfy the C2PRI property.
 * KDFs need to be indifferentiable from a random oracle, even by a quantum
   attacker.
-* A PRG needs to be a secure pseudo-random generator
+* A PRG needs to be a secure pseudo-random generator.
+* For a uniformly random seed, `DeriveKeyPair` needs to produce key pairs
+  distributed as `GenerateKeyPair` does.  ML-KEM's `DeriveKeyPair` is
+  `ML-KEM.KeyGen_internal` {{FIPS203}}, so the two distributions are equal.
+  For the nominal groups here, `RandomScalar` on a uniform seed gives a uniform
+  nonzero scalar, except with the failure probability stated in
+  {{group-nist}}.
+
+All three instances use the CG framework with the shared-seed key format.
+Their LEAK-BIND-K-PK and LEAK-BIND-K-CT results model the PRG as a random
+oracle {{HYBRID-KEMS}}.  That SHAKE256 is indifferentiable from a random oracle
+{{BDP+08}} supports this modeling but does not by itself prove it.  This
+document makes no claim about binding against an attacker who chooses the
+decapsulation key.
+
+Errors are handled as specified in {{HYBRID-KEMS}}: when any component step
+raises an error, hybrid encapsulation or decapsulation raises an error and
+does not run the KDF.  For the instances here, the steps that can fail are
+ML-KEM encapsulation key checks (Section 7.2 of {{FIPS203}}), inputs of the
+wrong length, P-256 and P-384 `Exp` on an invalid point encoding, and
+`RandomScalar` running out of candidates.
 
 The components used in this document meet these requirements:
 
