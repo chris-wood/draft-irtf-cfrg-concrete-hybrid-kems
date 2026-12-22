@@ -218,27 +218,36 @@ The Nominal Group algorithms are the same for both groups:
   the elliptic curve point `p`, encoded as an `Nss`-byte string using the
   Field-Element-to-Octet-String function in {{SEC1}}.
 
-Given a seed, the RandomScalar algorithm is defined as follows:
+Given a seed, the RandomScalar algorithm is defined as follows.  It follows
+the `DeriveKeyPair` construction for the NIST curves in Section 7.1.3 of
+{{!RFC9180}}: each candidate is derived from the seed and a one-byte counter,
+and a candidate that is zero or not below `order` is replaced by the next.
 
 ~~~ pseudocode
 def RandomScalar(seed):
-  start = 0
-  end = Nscalar
-  sk = OS2IP(seed[start : end])
-
+  sk = 0
+  counter = 0
   while sk == 0 || sk >= order:
-    start = end
-    end = end + Nscalar
-    if end > len(seed):
-        raise Exception("Rejection sampling failed")
-    sk = OS2IP(seed[start : end])
+    if counter > 255:
+      raise Exception("Rejection sampling failed")
+    bytes = SHAKE256(seed || I2OSP(counter, 1), Nscalar)
+    sk = OS2IP(bytes)
+    counter = counter + 1
   return sk
 ~~~
 
-RandomScalar fails with cryptographically negligible probability, as long as the
-input seed is uniformly random. (The chance of a single rejection is < 2^-32 for
-P-256 and < 2^-192 for P-384. The chance of more than Nreject rejections is thus
-< 2^-128 for P-256 and < 2^-192 for P-384.)
+`SHAKE256(x, L)` denotes the first `L` bytes of the output of SHAKE256
+{{FIPS202}} on input `x`.  The I2OSP function converts a non-negative integer
+to a byte string of the given length, as described in {{!RFC8017}}, in
+big-endian byte order.
+
+For a uniformly random seed, a single candidate is rejected with probability
+below 2^-32 for P-256 and below 2^-194 for P-384.  RandomScalar tries at most
+256 candidates, so it fails only if all 256 are rejected, which happens with
+probability below 2^-8192 for P-256 and below 2^-49664 for P-384.  An
+implementation may stop at the first accepted candidate; doing so reveals only
+how many candidates were rejected, which is zero except with probability below
+2^-32.
 
 The OS2IP function converts a byte string to a non-negative integer, as
 described in {{!RFC8017}}, assuming big-endian byte order.  The `order` variable

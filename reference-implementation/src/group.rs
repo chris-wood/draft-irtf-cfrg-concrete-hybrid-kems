@@ -2,6 +2,7 @@ use crate::kem::{Seed, SeedSize, SharedSecret, SharedSecretSize};
 use elliptic_curve::Curve;
 use hex_literal::hex;
 use hybrid_array::typenum::Unsigned;
+use sha3::digest::{ExtendableOutput, Update, XofReader};
 use x25519_dalek::{PublicKey, StaticSecret};
 
 pub type Scalar = Vec<u8>;
@@ -99,18 +100,15 @@ macro_rules! define_nist_group {
                 };
                 assert_eq!(seed.len(), Self::SEED_SIZE);
 
-                let mut end = 0;
-                loop {
-                    let start = end;
-                    end = end + Self::SCALAR_SIZE;
-
-                    if end > seed.len() {
-                        panic!("Rejection sampling failure");
-                    }
-
-                    let scalar_bytes = &seed[start..end];
+                // RFC 9180, Section 7.1.3: derive candidates from the seed and a
+                // one-byte counter, rejecting zero and values not below the order.
+                for counter in 0u8..=255 {
+                    let mut hasher = sha3::Shake256::default();
+                    hasher.update(seed);
+                    hasher.update(&[counter]);
+                    let mut reader = hasher.finalize_xof();
                     let mut scalar_repr = <$mod::Scalar as PrimeField>::Repr::default();
-                    scalar_repr.copy_from_slice(scalar_bytes);
+                    reader.read(&mut scalar_repr);
 
                     let Some(scalar) = $mod::Scalar::from_repr(scalar_repr).into_option() else {
                         continue;
@@ -125,6 +123,7 @@ macro_rules! define_nist_group {
                         .to_bytes()
                         .to_vec();
                 }
+                panic!("Rejection sampling failure");
             }
 
             fn exp(element: &Element, scalar: &Scalar) -> Element {

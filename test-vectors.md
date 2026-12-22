@@ -63,18 +63,18 @@ encapsulation_key = 3d209f716752f6408e7f89bceef97ac3885300453779
                     9d8977c1a47a354e7c527fdb1672e166917b95cd6351
                     820261daab361f8a2dcbb240c55abd6a8105e5291b42
                     7b566d731e6b7047189cff20d8b120e0b3e72472d1b0
-                    086812200fd3698e23f06e4f4e08bbb54cc2049c039c
-                    845be659999c8fa48d7f62327c146cf1bc0b0bb1b91b
-                    30174b7bc220d422023bff6b0dee263532c503f3982e
-                    4d3e27071b855578a9a9aa63b8a8c339bf
+                    086812200fd3698e23f06e4f4e08bbb54cc204b8ca04
+                    391a9935e7870913dd76c9d6170dd9d642ec63f528a4
+                    ce7684b219cf256c6f4fe0d1678c4728ebf9242f3c9f
+                    9175efec58032fdf026d51b95f626457e3
 decapsulation_key = 00000000000000000000000000000000000000000000
                     00000000000000000000
 decapsulation_key_pq = f5977c8283546a63723bc31d2619124f11db46586
                        43336741df81757d5ad3062221e124311ec7f7181
                        568de7938df805d894f5fded465001a04e260a494
                        82cf5
-decapsulation_key_t = e00b3f9d338de90488973787b0916a4a9ae8bebf4e
-                      2bc07a7bc18f1a62215182
+decapsulation_key_t = f3b53bb26c60e12c6fdd460676909c33282d802698
+                      c47872e57460b324132dfc
 ciphertext = d81018a94f8078e02105beaa814e003390befa4589bb614f773
              97af42d8e8150796f2c88a4efca81b8cf93c0ae3716c54ec1b0
              45e3875f38c2dd12d7f717bd7fb701a9fecda5ed8b764c9a35d
@@ -117,12 +117,12 @@ ciphertext = d81018a94f8078e02105beaa814e003390befa4589bb614f773
              1464139db474afab5572f92a2232b59be56a72c0505149dae5c
              de1e602877037de7802b5f6fa47a4c9a3e52d6ca15339920254
              e9ffb53c7b834cc0288ed9905a1841e9390ea94a8898bd4c6b6
-             d6027e4d43c7867242515bbeefe12340fc04428a824ea7cf56a
-             d2a64ed368b71315d80cee846007cff1d2eea2c3f0f92153730
-             4ae598f98dd10d1f102811a4e2d161c3fd8bbb193d4b25bee95
-             0ac839c0f9d
-shared_secret = 9bd018e869bb01b63fb8f5da374a73d347ea14cb2bc570b1
-                3d0908e2288ec456
+             d6027e4d43c7867242515bbeefe12340fc046d9a1d9dbb66cf0
+             9af3ddcf3a9a36759b49a3eb9d11ecc81e70fdf7a0f59bcad7e
+             7fc6d51729b7a79a930fe5388ef2c644ddc054dba6b56d52b27
+             fccd1b1df66
+shared_secret = 1b4f1db7c3c241747ff3b94457bca26cfb8a0596860afe89
+                ea1a93b3fc77e5c8
 ~~~
 
 ~~~
@@ -188,18 +188,18 @@ encapsulation_key = ec7b50cddc8360f98b189bac73d395ef947b37d84538
                     40b1a3431ee0cf27b23a50373d59976d82b5b1ce165f
                     4aa1361157afad564081c85777584dd6058a1a4663b5
                     3234d7264fbac6877351d1928c6780f77d4720933727
-                    1e305370df9aeffb74d7c75de55c006e2b2a047a93f1
-                    833da6f7c4226f8c05392ba90626e4ed81bc9dff573a
-                    a243055f08a567e29577ce8dafa08297e6b04a779bed
-                    852b95ec0ac14e04b1cb58eb656455bad9
+                    1e305370df9aeffb74d7c75de55c006e2b2a049e3b61
+                    e5764f947fbea5500fa89f0c9df6b5e42759b863b0de
+                    3ca5063c999460de0028f602e5a126aa078de5295fd1
+                    2f617e01c958e5ccb543d9feb727321658
 decapsulation_key = 01010101010101010101010101010101010101010101
                     01010101010101010101
 decapsulation_key_pq = dbf77c8d79c80ad6b0763d42a3fe53f0f1dc03022
                        0c2e3fedc2aa903abfcad08330db4ba490ccee095
                        988d9355e816055cf986e280532d47cc19f2240cc
                        23419
-decapsulation_key_t = a20315485f73a3c17e18a3f155ac33e9a980896b2f
-                      17dc7f96a9495d95840560
+decapsulation_key_t = 56151d7b754a376a06ab8d83353a2c17589c6c30dd
+                      c9fff3773bf8b100875ee3
 ciphertext = 600ecf4026683898d0e339eeea9ebd437a4a802952bf32bfa32
              6b48eb74946d0cdd5437e70df4b6b7acbf79efe60ddcde985ac
              fd8c2d23775e1ecc54eb6ee03dcc9b4aac150172737831adfaf
@@ -242,12 +242,12 @@ ciphertext = 600ecf4026683898d0e339eeea9ebd437a4a802952bf32bfa32
              01ba23e266cc6dd266c5a81af58ccf1b5ce0440efdd1fe7bb42
              177679b5e5095ffa0d453bc17b8921008531c2d096a3a4a4856
              3370462a59fe1faff2a81603f2d09ca2e0beac44204a4e03aa8
-             52745b1747bb6c424206ae093ecb91789704203948060efd681
-             edaf7f1ab49d5f631f1122d2e0cb452a2ce5490497b32df2253
-             72b80b86e5a710a64e8b4d92318414a179479b96827f3379de2
-             47163949084
-shared_secret = d33a83edb4fb5a7508686ba4ddff001c17ba8890e9e3be06
-                7d50c959b512f9be
+             52745b1747bb6c424206ae093ecb91789704b45e4e21f4daf40
+             676aa1661fc6c5a306e851b3ff4316912839b0b994b657838b4
+             84fb5bd05b5388fe9b7d3ea99d578b4573ceb458627b4873219
+             13cf1358779
+shared_secret = 49c041c0b5061d4dc00de2489d6a7408c4c3a9754eb437e7
+                d7ba29261c2a17e6
 ~~~
 
 ~~~
@@ -313,18 +313,18 @@ encapsulation_key = 08118d8819772292c976ec971ee3039195800c823544
                     7272c8ac2c69b01f715dda83377aa093a044541f6000
                     848ab1ea65cab1345135a4552be42b27c4b980065694
                     134a90d436f0e091b02a02aa99eac7339907afbbc158
-                    a5127540423f23f6927eff66915d745f4d420459d505
-                    7631d94214461c9be803e9d6080e108978f60af4795f
-                    c34870e1c018198d85a4a116ee21df20fe81d9218ee2
-                    2a9e81652b806a71aee14f84507485356e
+                    a5127540423f23f6927eff66915d745f4d4204c457ed
+                    1d86eff3f4a535c9fa529329c771ce8835a5787d51fd
+                    2a685e64cce1a6e80ba66ee4347a6730ac101f764462
+                    f7a8e01c527594cadb073dc4d959325fb1
 decapsulation_key = 02020202020202020202020202020202020202020202
                     02020202020202020202
 decapsulation_key_pq = 971619c09e6627cea855bbf7817dd36cdbf7d2de9
                        12d66aa2d94dd0da30c9ac1200fe81d6ea2b42928
                        de29420fb451103347536bb655a2bab5fbaba8a67
                        86fe9
-decapsulation_key_t = 96141896442e2dca19ab5f49cc2450f804fa3eb949
-                      7f879679274166881596f0
+decapsulation_key_t = 32672ce98470d840da030bf30ddff6b1b7ee6f2c0c
+                      d6e10c3b2cb0a78dd7f108
 ciphertext = 413c55d5710bae6376761dada807daffd4dc45f9f70d825e0d4
              6176d4a342f58f20d61879215bbe4a774588838175342628a90
              5da0dbaa1346e8e913f4738defa0768445f1c625d296ab06cd5
@@ -367,12 +367,12 @@ ciphertext = 413c55d5710bae6376761dada807daffd4dc45f9f70d825e0d4
              995cd433a77a9d4ee25e20f757cf76dd702f7c8f22a2677f03d
              cba47ea1996b9d783e44737ec501a8c75acb6d7606a2b6eb1e0
              69576f3a87b32e587923fb79171c77083bb629efda6b9ddc1d5
-             66d72a53161c165d0ccea7674e5b1af42b040bbbc5e8bc84bd3
-             3d1d3ce03ffac9a747f4c1993fddb2ec93a4116a86f022a77c3
-             c17191559a4c2a1aa57e79b8d1977da2c959172f478e341e270
-             28d69fffb7b
-shared_secret = d17a7ca859a18cfbb5fc7bcba2ec54aa0e9ac44959023199
-                fff5b60db9f24401
+             66d72a53161c165d0ccea7674e5b1af42b04f586faf4620b75f
+             1e06fa2e713b9db6263bf595eef5544d07b245b8b848a2f8172
+             24b36f500a2cf44cfcaf055a3bc037f04a80a9f60ffb3644257
+             6f988502b12
+shared_secret = 8d63040dfb96140acd8f727a99617ce0e2ed14904e0c910f
+                fbd9225c49099696
 ~~~
 
 ~~~
@@ -438,18 +438,18 @@ encapsulation_key = 04ccc68ebb7b60c6148fa94574ebaedb9c5ce5eb1ad6
                     1d3c01983f851474c3832297019a808ef64957d79025
                     78981d9231b382169d533a2202e95d18f152e8fc25b6
                     15bb8a65482a2167df6ab2811c73bf8fefbec077f1e6
-                    68494d422443a083b9619254ec3e6bc6f3020478cd35
-                    c1616ff29a1960108be12b65f0a299f3e1a5efe7664d
-                    dbe33852e4805aaf60435efc123144540391b81683b5
-                    712fefe40126d070b4f9fc5e409da896a4
+                    68494d422443a083b9619254ec3e6bc6f302049ace44
+                    5b837f97bee037cabc0cf733c21709318a8eccb66c49
+                    a4ab918067dba823971b69bff4e2795787e264cc48ed
+                    b5e117098ab31dcfbb53126a5cc7691f92
 decapsulation_key = 03030303030303030303030303030303030303030303
                     03030303030303030303
 decapsulation_key_pq = 49b46321ef5a24c1c036750879c0ad29dd08607d4
                        89bd7eaa5869492759d994d875e0beaac3cf90df1
                        b3f1e0dd70357a5bafaec8a36fc2d9b72edf3f57f
                        9db20
-decapsulation_key_t = d20034c38088ae9e3338d75e1954dd00001bda6103
-                      6eabac6a3ee56339d37ce9
+decapsulation_key_t = 94afa26d7642ed57c3c1c5fb55de01ab038fa29767
+                      d99e9c0a63936998c7e3f5
 ciphertext = f40d556d507802ebe7be0e65ab82b0aa9ff26c825d24f98148f
              75d7e910d6c7f5852e7023a4e246be81b807fea96928da6a8c4
              d23b8326ea90aa7f1f0673a57277bdd08960f7f886777f1725b
@@ -492,12 +492,12 @@ ciphertext = f40d556d507802ebe7be0e65ab82b0aa9ff26c825d24f98148f
              f114d394c08ec5ff221e9f9ce7b6508eb6c38d6041fbe7319bd
              8874f35bace85c0bcc08cdcc642ae7fc264b9be08a26e5ec6a3
              618a078a128d0b8daf46e404eee4123b379a81680c8336036d9
-             a44c12bcc23ed7b1b96442108843e5fcee042394b456984b83e
-             a7859f7a0fb6475d53b4fd55236ecf4f33183c1d719ee10683a
-             6b689b463a823665a40b63735647c2930f3c4b1d8787d4199bf
-             c2db8499e61
-shared_secret = b3db69cc0385b1ba716128b70bd4b93288f945f418cef51d
-                122ca7a4de564a81
+             a44c12bcc23ed7b1b96442108843e5fcee04ad46ebd02cd8ad3
+             f8d1bd80fd9faa1cd4ec44e95b8298fce2a1a572cc0cdcf660a
+             0c304420ec1cc0bb1baf4dd9833a00c0e88046dcdb688a8fb2e
+             b3b691e454e
+shared_secret = 32711d5eee5d964a49491b7bf6be786c391028fb143ac5e7
+                0e8944c0f14de287
 ~~~
 
 ~~~
@@ -563,18 +563,18 @@ encapsulation_key = 6afa82ec0b8e8449591cb9a11be36dc43146c18a6ad3
                     130d26b5c35322138133c083aba300a5def2c4f0d94d
                     4267a2ad23420b768c77d8a1f0428536667d2df42127
                     012291511a8c72738b82f0cff83b9315330886d61118
-                    0d2383cf551afec4aa7515eb138a398eb44c0499863a
-                    8fd0da2530b7deefd5f1183646010555333a6cd0e6ad
-                    0d6bf919678252c49358a35322a458530b7c2b60f3b1
-                    70d50a5892e06a9f82ee0e34d56c99312b
+                    0d2383cf551afec4aa7515eb138a398eb44c0406de54
+                    cf02a5cef938cadecb9a27ef804ddba74d8f2faae177
+                    6153df13b38f76417fc089a1de4cbfec6b5b99468931
+                    e55f9083d48290957bd10012d2f84f9647
 decapsulation_key = 04040404040404040404040404040404040404040404
                     04040404040404040404
 decapsulation_key_pq = 79f1b2ce3b601ebf5ba31006e5a8e4c86cd58148c
                        75a89173711aead9accf09f158d0facb085bf624b
                        4de5a388fab8e60419b04710475367a0fa9c1397c
                        96d61
-decapsulation_key_t = 432eab0f3a8eeb77c6b0000b9292c6e163914078c9
-                      4a161829fcfb9bb3447393
+decapsulation_key_t = fa2891a0fb13c3c4314eeb82e1c37f0c820c1814f8
+                      7fc4316739f3256f95349b
 ciphertext = cfe31862853164950123baa75549418c7a406cfb60003b825eb
              292f1ba1f25c3b5b044dce0b8b16cb254d69658d516cd3445e3
              f18bcde32c4f46b4ac25dca4c4573647ab7cefd7fcbb7c192d9
@@ -617,12 +617,12 @@ ciphertext = cfe31862853164950123baa75549418c7a406cfb60003b825eb
              c64616ea42a0b0c6cc953c748a550dbabd74010cdb8fd19c886
              2473f826267c8cf41cfc36100665ebd766390d83c1b2f795cb6
              d3c38dcb8e98c6ec0cd5111108a079d57f9b16960d94a4f238a
-             6d7a25b6253b0ae0088ce414406fa7d02004692681e4d957786
-             be9fb7f064113526389dab6ff0a2dd6dde42c5e579bf996d6ea
-             33dc52c8b15c92b6172be0781e33960066650088274ae577e64
-             65e8fcfcae7
-shared_secret = 794e2f99d9a890c338c24a018035f8f51db576faf0cde96c
-                f777a81bdccce864
+             6d7a25b6253b0ae0088ce414406fa7d0200476a15ed41de43de
+             350b246de3358684a09663a0d35bfd8258cfc382ef13787c24d
+             a1acb1cb5a40e20afe8b50e384f601682feb3acf7c8ed3cb752
+             d86b72bdfd5
+shared_secret = 0b5c4c6cbb56bc73cd04bdae778c6ea0b94f09ea30bbaa4a
+                4779197c29136e9e
 ~~~
 
 ~~~
@@ -688,18 +688,18 @@ encapsulation_key = 33393446a76c2c01b44da5696d8452b29ab7b9178776
                     3d5d974963a524bf708c44e198dd212dfcf69213a42e
                     32e6b7c860148ed38c51002b83b0c4b979b52a753bf2
                     c3381c027623b8a8251e60f55524b56b959a14d84637
-                    086a15567717dbda7aff9fd61d09589ac8c0044538ba
-                    fea1200548046b8fe3681cfcb43a8a1b5df785f3b0cc
-                    713c0bbbffd9fd691df9acd2258c9671a14b4cee573e
-                    711cf6d8eb9ee01f9563dea7438d484b5d
+                    086a15567717dbda7aff9fd61d09589ac8c0045e1fd3
+                    3054670325a293b250dce5511913bbf9006db4dc7096
+                    a4cf1eda90506d67a26f7c4430c323a2b0c5817b502d
+                    129b2358de9331d6523b4ab7fc10802bf3
 decapsulation_key = 05050505050505050505050505050505050505050505
                     05050505050505050505
 decapsulation_key_pq = 749fe3a6fc429b2369d9e8191f72d4fd3b292f2f1
                        22312bfaf4b6a90f1600c4670ebea7aec851d89f0
                        095c61a2caffb37f1ba7f21dd514b0e20006969d4
                        85ca9
-decapsulation_key_t = 730def4e090b60c056e1a9b653f479af7398bea957
-                      71054ab4f455c9a86d7e49
+decapsulation_key_t = d7e07bb440fa876b5529801b447333fd7f12c56e72
+                      e3ff662c769042dd99bab2
 ciphertext = 6dc476cbc91fa3895cfd69bda5799b95b7c0dc87e5c78dec9b3
              67df58abf3e7852afb7b31caff856e5e4136a23a24f303c6100
              d9a0a6673164f6f44ea472f4614c2b42496d0049a27e02f1aa4
@@ -742,12 +742,12 @@ ciphertext = 6dc476cbc91fa3895cfd69bda5799b95b7c0dc87e5c78dec9b3
              88c12d9c233ff14f63ccfd76a8f046cc2d96733e72d56c835db
              c9a1aa2a5bdee915ae7eb3e5dbbc8ba24df6e634bffb4364a81
              039b06a2c5cb31c9cd8985e7fe2985c3e0a8f1d52feb2bfc354
-             9c3817989cc1746fcfe8938888e12274480491e5606800961dc
-             7aea82d793c00281add579d5b6724edf7a5baae285fbc7aebfd
-             9c9304f962b145573b14191fae24fe3a912920593fbb7cc1418
-             6b3374849b7
-shared_secret = 6f1c317d16608f309e6b59a48be62722081f4e2de9e2742a
-                6d0e94679ba856f7
+             9c3817989cc1746fcfe8938888e122744804370a51598c6d857
+             d12fabf263263b7bf5d7e8fd45710ca8ae4e68a49c0a091a83f
+             33a2999929f2832edc1d91848f60ba4a21f7e2f582e278fdd64
+             3cf16d81ec1
+shared_secret = cf16b0f351bc8e0141efe3ef972c2c67b959b7b6671836ce
+                beaac09fa4f8b234
 ~~~
 
 ~~~
@@ -813,18 +813,18 @@ encapsulation_key = c3f9a6305222862c2c89ec0dbd805c547b2120405ba8
                     8c418118e2472c66511ab558aa06f03fd8fc15f10a20
                     99dc4df1360d15910d2a7747d8abab40fa3d77b7470d
                     8477cd63024aa40268f55139d37548223ed5823f1368
-                    05752c0b5f7f23edfd90a89dd1f90ee344df04636cb9
-                    7be2406e5515641b4c5ad186a0789e8ba48ab830d4f5
-                    70cfd158fdd63d38de1e9252baeca9a76c4afc776826
-                    6428caae913d203f4709ef6dd7e67544a9
+                    05752c0b5f7f23edfd90a89dd1f90ee344df0430c604
+                    8cebb98be492df48a9ac166ffa3938f6ed0a1d610b68
+                    5216d348c3898b94ca2082b0cba486bcbed35f690179
+                    ffd891512fdecfc8bf8e1e443ae91ebb8b
 decapsulation_key = 06060606060606060606060606060606060606060606
                     06060606060606060606
 decapsulation_key_pq = f7d6c6a46a9c534d6ee0532938a99f0c450da4935
                        e2953c4daea5d5b0a59ea69c700a40817fdf445dd
                        5b73ed69a557afa27839191b8e71214ef9ef97e9d
                        9bb99
-decapsulation_key_t = 0a925a53f7ceaaa373f3f8ecf9c2d9eaeb351eaae4
-                      dddecbd7eb180b5432306e
+decapsulation_key_t = 5dd0549a889cb6f1934c9a24f93fbdd54e434b4932
+                      f02f0e03c9e348b87e35e8
 ciphertext = 56a06e6443b53c24f647cb6798257899ea1c49cbfd4c4e3e54d
              d73a1139dc4df519067a5934733a34538f941cd9a2d9de37162
              3247f1bbcb728d8cfd59b59d6995a2430ab14490b336ac502cd
@@ -867,12 +867,12 @@ ciphertext = 56a06e6443b53c24f647cb6798257899ea1c49cbfd4c4e3e54d
              58ae1bf76cb642db5772d672d932a336cd838339d9df2dc2459
              a15c173b9e803a53112a081e7c2c945786b24e6d226aefbe7cb
              184a23dd504813975e25067f33bc90e13ecd4857473e0bb0fa3
-             3b3f5f0255eb51da214717511378927c0d04d1bd4143e815d83
-             2d69af2ab208a19243a0371c1c70ad3821863aa851b5447c53c
-             391417dcf8e0506aab617792f24c80e4122f99ebb25341898e3
-             0d8dbda4def
-shared_secret = e324b3ae9780cc6d0a54aa4262db9c9c5948ebd45df2f3d1
-                0eb22ee23bdaddea
+             3b3f5f0255eb51da214717511378927c0d040fe2a37902b96a4
+             b373156fc45c4f03f308181e0ef8aa1458dbc7faa7389483e82
+             3063ba5339e92ff9c8529486ba2a8fc6c916cced61fc6776bc2
+             9a6623c9c93
+shared_secret = a2d8cd94ec4f1ad19bc9b85d19070357a579d58f4df6507b
+                dc443f9a4e0a4e31
 ~~~
 
 ~~~
@@ -938,18 +938,18 @@ encapsulation_key = 0e12760b95266a50a52bc6ba3df697c1261d3ba51098
                     7243551dc31b884867b3e9418c1d5196f83b2e7edca5
                     5cb21dcee430969366fd02a85debbd759763010cb918
                     b13460c33bda4b43c2aaec2b4d19800eb45b65c915f8
-                    b969eff9e9e356faea1c9cf69659599b22f50436ea13
-                    cf2f1f0ec871c3a10ac0b36d877f200bfb728d9f3f8f
-                    5f014f211938c615f1f10e5000eb9d2243df6e9c8da3
-                    aa6f2f41be8f46294d2e49c4b78409101c
+                    b969eff9e9e356faea1c9cf69659599b22f504bc830b
+                    eed006743ef0642c11b1d4f6b1fae0ed5b969d76ba9e
+                    42d4159cd1f76a6c05684fe23c4fe0556ed5e591ff2f
+                    52aa1242f2ed768f0d24e62eac0d2229c0
 decapsulation_key = 07070707070707070707070707070707070707070707
                     07070707070707070707
 decapsulation_key_pq = d7b4cf68d3f1b711924ccded71a241faf8162f7ef
                        6ce748370a10e86b94befc198683377946eb96641
                        eebf10062c6dde3a010a09b2ceb1145210a9c17ee
                        fc5b7
-decapsulation_key_t = 19d62650372cc18fd0109cd6394d638ebeb5f4cae8
-                      36ca4aa56825e9056e3ad5
+decapsulation_key_t = 05c9ec752d369b58cbe0b849881da2437e33d12343
+                      62ca65489ee71006cb3e01
 ciphertext = 892f7a7985caf0c231b2b35e3bc7de3e5a4739b72d3f9be342e
              326c0173d55a5089ebe9826c834792a3236800eecc2612b4d92
              ecfdbed013a6bfcd4d1ffe5c4150e7257a9e7c0b2e0cbee757f
@@ -992,12 +992,12 @@ ciphertext = 892f7a7985caf0c231b2b35e3bc7de3e5a4739b72d3f9be342e
              faeef141d8d0344d70ab0795a6668fae59aa65d411107631415
              112288c7e3284e26b5dcdabf6960821bb74c79fbc6fa73da77a
              4220943e86cdaf4a73e1c5bd918eacd53f6e085a694b9337385
-             b409bb1f8604ab2b9bbd390f69cdf50ec2049f2e279a3aec282
-             62115bb6dfa3236bd67d6324c60df93974d6e02c4633cbfb821
-             200ce8b43977992a98e1c712fd8187eaf9542db5f05267f6fcc
-             09dc523c960
-shared_secret = 5f8deab6c11f05ee208ba968d28917f8219ba2c0c30d4165
-                1c3382f4d56483c6
+             b409bb1f8604ab2b9bbd390f69cdf50ec204f90045bd021ff5e
+             6f9d1e56a88629d9138654b75452ee16a6bc5386d816ec67d52
+             48f8d1c4ca2926cc1c57cd25f678c161a8e28c225a5090f5229
+             f47a81fd037
+shared_secret = e7b128ba3d828581e1cb1e743ec2fa545b893239f670d019
+                13f79d845d700ea9
 ~~~
 
 ~~~
@@ -1063,18 +1063,18 @@ encapsulation_key = 003180282264d14206367c682c2a282a58c114675507
                     b546337428a7364ec49539709dad61943a545088c754
                     e27c857910713376b859e392d0554a09c04d29aa8adb
                     8754a491059903221d689fbaee7d0a714487053a812b
-                    f22bd20bcc6b3aba85396dac337ad43e5494047412cf
-                    9d1e0099d80dedf5f435390786c8a9c327e76394d420
-                    37808c7f2c12253e45cbff4a9f544b175d24b7655a9d
-                    946ab533b0fa10f5108b17c30772cf4172
+                    f22bd20bcc6b3aba85396dac337ad43e5494044c0fcd
+                    50102c5d785c2d94d45e05a7a91daa8094507b49bdc1
+                    771f81a7536361d34cca4994802d7b524bc8e3a93e16
+                    7a2003e8cdcddfba86ef1d19f9ca37b759
 decapsulation_key = 08080808080808080808080808080808080808080808
                     08080808080808080808
 decapsulation_key_pq = 08f68b3e03568d1e99c5c2167cf41dba4a6077557
                        4d21a9c79414bf1fb67a547e91d5f36267ef061cf
                        681cbe41b9cb15c17ee52a3579a51c20397ba3bda
                        5ea72
-decapsulation_key_t = 76a574362e7f03f27cc6f4288e046d753df47649c0
-                      07741468fc4d252745150b
+decapsulation_key_t = bf4b6c76435ddb44c2795223433df1104ab84299ea
+                      763831844c9ea95f771f5b
 ciphertext = fefebc6f6f4dab06bd9b8d0a3a688b06e4b3ce999cff7eb763d
              80f6d288d9d8c58d240d8d217064c9848a1508726829e177a02
              b99ac33ac76e50a82d31e9f952098c4731a0fc35c9da8e9c87a
@@ -1117,12 +1117,12 @@ ciphertext = fefebc6f6f4dab06bd9b8d0a3a688b06e4b3ce999cff7eb763d
              a18972714aab79b72939b9f4d3190b9bd64282c0e630b6d8c67
              55d291e33dc3cf6b6a740b565b1cc292f2cef3b8cc6a6f13a3c
              7b06525e4e7897f63c82502f7fd77bae5a80a63c7436fdc8387
-             787ee34a000ac1512c5bb3820dc6a9b49e048ae622962818294
-             b8210f6b88c29739ef9e92b3953c7e073ae38dde178f60320fc
-             974a311b78d6820593ce11cff1ef147dca0d291186a45d823ee
-             52d4faeb861
-shared_secret = f9d4fe89be29e5438f8ed2ee8d368c365e550b6336c55a4d
-                91f3d96dafb3191a
+             787ee34a000ac1512c5bb3820dc6a9b49e049faa6b598179886
+             7f0e8bb0c902a60780d12aa1f821785995d36840503abe5c722
+             6637a1e9594931e3abdc8e052087237c4cae3b2d5817bcce7c6
+             2f42a616652
+shared_secret = ba6e579082cb375adcf70186630a7cd766a7e15e98c40af9
+                41c76cafaee6b5ee
 ~~~
 
 ~~~
@@ -1188,18 +1188,18 @@ encapsulation_key = 460393d6222435d92a68eb6b2384ae414ba04199ac14
                     245982aea0b39c24a67effe65a91b211ad7334f8e485
                     8a3b7d0ef21b3e443c0cb64e089408006b103f3841ca
                     b70b046b98e2c8aed94ad683208e265424b077389c2a
-                    c6571f216fac52e35cd280e51aaf6632816204c82a04
-                    f09e4fda885db34fcc3be3ff41f95700e4593bf825f9
-                    3ab30469733d373e450b125db222ab72f2ade96db31f
-                    ee093fcf254511547ac1ca7e926778f133
+                    c6571f216fac52e35cd280e51aaf6632816204fee8bd
+                    a478653265dc8876a15eeb9b50027e69fbef408b0e6f
+                    d2c0a7c714e79a43baaff01515e2b29b1027625609b0
+                    f1a2114a4dbb396eb507ee7f0c61283436
 decapsulation_key = 09090909090909090909090909090909090909090909
                     09090909090909090909
 decapsulation_key_pq = e4c190b41d18fe33b5710819eb4a962a2a6af9cd2
                        663d9766a4896481dcfc8b89687089a9797cf2f69
                        d058df1f690441dbccf3faa91ead65b8d4dfadd6a
                        a4912
-decapsulation_key_t = 00ee28df5d8544c9ea9a79badcf995f43af90ef255
-                      b64b6ca0c8d194528f7152
+decapsulation_key_t = 030f947cf6436f0647937c118a2e0bd42aac869073
+                      cb903e1f1dbbc555cfa68d
 ciphertext = a857a7425c6077dafaef133c62869e523a4b41110cededea6ee
              66b9a6bba634d92cb41d5fbef2ccd6f5f057951fe1b44e224cd
              2314c9ffcdf4c358979d6d065f1f12a51033640c07965e6d434
@@ -1242,12 +1242,12 @@ ciphertext = a857a7425c6077dafaef133c62869e523a4b41110cededea6ee
              95d6ee47b440e16a3615f341d4be41239336b02017481968173
              2503f275bf8bc494c251e5448ff32bffb3fe0787482b796c37f
              d8d25a28ea78620046b192ce46fa4c798c0feed181961441332
-             6eb373e622834afeaff81aff308caaf83504d31b9898e848b39
-             6bc86cc55c519f1a01125995311ba37d96aa59ff464baf8885f
-             3bdd10b1c92f0b286990048d58105a7ab5ec1755763ecb4d20f
-             d1817d6b2fd
-shared_secret = a0071e94b4d0275ed91dfe4f3fe87dd4a534269c7a5991fd
-                c27ac31933fad24c
+             6eb373e622834afeaff81aff308caaf83504c8bed32c6448c4a
+             f31d797840ac9f5fc7e5750b3d4abfb7694c88a876f6a81a188
+             93bb17f1ec0cc57aee3bc240bf106522771021fd8bb3622bcef
+             6508ef9a929
+shared_secret = 0b7632976bb2b6ce0a03f352d8de14bca45ca5d07e952978
+                ccc025b5dd6e7192
 ~~~
 
 ## MLKEM768-X25519
@@ -2512,20 +2512,20 @@ encapsulation_key = a10bc8b554cd51980cdbbccc3041420fd320fe8b74c7
                     944338a69a668254c1150ae05030e256b2b67661ba02
                     7d97576da613ac8c7c29051f1240b96b0c127e264d5e
                     1dbbfe9561a567d5c9103673b446b3ccea6c5f7f34f0
-                    9348a5d4a58b0498871dc940ee97b50c0336f9a60c32
-                    99f99560ac70657a27befa702265ce590583e04a2832
-                    6092d3dea2118dd1df5e81d7d3014ec4b5ce67dcb45e
-                    f001769dd5d5ada76934d38d740924712bfae672169d
-                    8f8744c151346d285fbb653f83aa0f
+                    9348a5d4a58b04e59b56d0554598c54c80910ac57f8a
+                    4325963a36fb540b20247a56d504e43cdcff7c5cf063
+                    3e3ada411b2b1583306698249b28762c6386149eac7f
+                    c55ba3ec1c590db32e8e5b2fac3a6a627f9f1a8a394b
+                    272a2713e82e2cefbbda09b9a22329
 decapsulation_key = 00000000000000000000000000000000000000000000
                     00000000000000000000
 decapsulation_key_pq = f5977c8283546a63723bc31d2619124f11db46586
                        43336741df81757d5ad3062221e124311ec7f7181
                        568de7938df805d894f5fded465001a04e260a494
                        82cf5
-decapsulation_key_t = e00b3f9d338de90488973787b0916a4a9ae8bebf4e
-                      2bc07a7bc18f1a6221518238c5c4b1760c4ea8a9e4
-                      7beb174f12d2
+decapsulation_key_t = 13a12672d88fe120d431e9ac7eb62ac45efde714ff
+                      0ade4218dcfafc6e48ea19ba88f121cc28781f0b67
+                      a3390b9ca42c
 ciphertext = dc63d18bb9715fb6e3ba71cb439fcd3377a75305cc9b144e675
              8bf5794a272e6b4a0da33234c0ac1bb5b4e60e4c82eb1fb780d
              59e4e4616641a0595ba031e3ae69d971dcd5fff14e21731a8e1
@@ -2587,13 +2587,13 @@ ciphertext = dc63d18bb9715fb6e3ba71cb439fcd3377a75305cc9b144e675
              2887de9564881d735c05f83aa474b3d4cd133a630ac63850771
              cb5270f6cb7a391170d66af3e4901b6eb0253f3f34ef57d6bab
              d97aa99ce718c3bcb53ff13d4028a0c943bb9681106ce176242
-             cccb75df1d3f8d3706e5b068b042c3154d5e6292581b36499e6
-             b069b9a490aa67f0675390539da8555e6a4e8a35a86fdfea83e
-             1387bf4acc650ec1edae7c99aa3a48306ee1d1a5e513c0c6901
-             f64d0a3ee285de3c11d49f90cd4323dafda14832f0d8b760c0e
-             5a48633c967cfaf
-shared_secret = 8c028c6ea72a1c59408e2b15dd8fed8008517e861cd2329b
-                159bda1919ea656c
+             cccb75df1d3f8d3706e5b068b04a7a3329a748b71e7239f8e66
+             1d295fb03fcb9c21fa3cd68b1eeee46d0ccc460064a0728c161
+             b9bfbf1c96a0ebbad403a877c98be562dcad2e52453b356f476
+             cac10978f9bafaed3deb51275314aa2c6e779075883bd75b483
+             644d3ee99179674
+shared_secret = b3216d45ae0308602127c3d39d81416778b3ffaef77cef29
+                f5515765da1ad1b4
 ~~~
 
 ~~~
@@ -2674,20 +2674,20 @@ encapsulation_key = 6a0684b22b798e76a4407b87f6b7540d7ab75460692a
                     98d813813664af9708a21b435ed6bb883dc2682fcc59
                     28458a22101ddb594a616c34ab8322573226cc9b498a
                     40808330885f206b72049a068b70202d8d71fdb3cb17
-                    7d4670d5a5fe04584e2dc615b45facdbf7dbd82ae961
-                    faeec8274218f2e9f4a20d6aa9c78a7894b7d83ff770
-                    d2a87504d5be54954b03ed4236c6d1485236fcbae4af
-                    881600bb618ab00c7f20c27a3a2767d729980e360731
-                    3e83cdc11aa972d4e74b4c00c2ffb9
+                    7d4670d5a5fe04ac0f60a31cd308013d760c727ef496
+                    57ef09f105ee389cd62fc0269ac950c3f64fb50a73b2
+                    5d17481af2baf7432f72f4bf58861e2729f3881019f6
+                    7fb47adcfe23ff463b1ad87abda1664b3c0805ec8f9d
+                    fcee022899baf985524696dd4358db
 decapsulation_key = 01010101010101010101010101010101010101010101
                     01010101010101010101
 decapsulation_key_pq = dbf77c8d79c80ad6b0763d42a3fe53f0f1dc03022
                        0c2e3fedc2aa903abfcad08330db4ba490ccee095
                        988d9355e816055cf986e280532d47cc19f2240cc
                        23419
-decapsulation_key_t = a20315485f73a3c17e18a3f155ac33e9a980896b2f
-                      17dc7f96a9495d9584056074085b1a8590442290fc
-                      46b4705d732c
+decapsulation_key_t = 98d857b19e0dcef00a25bd800e94d88bcf9dc80a00
+                      8e4971faa72a51249752f7e2beb5d4b9dae93df784
+                      624ef4985f09
 ciphertext = b7ef5cf25fce247ee4a1ac8a0b6bfcb31ff4060ee7082c25789
              7829268f59afa7c973e233c666ede6754fe326d01dc87097972
              32a833a1353d651250437d21d5a97cd761a335683830b1e7167
@@ -2749,13 +2749,13 @@ ciphertext = b7ef5cf25fce247ee4a1ac8a0b6bfcb31ff4060ee7082c25789
              ebdd2e63e1a4bd94134b7d1d1fa08e1de070682ad8894edf639
              578b70804e4ca3ed6f4dd22d570fa42dc3534fb3498609f5f5b
              8e77115bcd295657f9c48f3aa96cffe6412e6c969fbc49332c2
-             a8d8ec5d6e2c3596d878a361104025f5f77f84dc9ca38e6037a
-             bc429c6f69d3a237ea0e396e4f659e41068f4a08e4fafa287f1
-             7bbccc8b357b6e49ed038b5bf39d7b22836f0309969ef69f189
-             8cca11479f4db4ce2eaa3e7987dd35516c0b8f3157886e5732c
-             d865f794a2a29ed
-shared_secret = b258b8edf4851b7c1a86cc820743811c52d4bff678e8b94c
-                f6bb5f3714b7dbd6
+             a8d8ec5d6e2c3596d878a36110444ed65b407abac54b3c3357d
+             5ca8b9ff0698c025183955f5be0624bca8ab95f53582aa55a03
+             7d80b3c9a9ad40af917c6acfff795e8cee99ce22e16b4b06ff8
+             4a77b6c91483c397c91ffc2f8fbcaf851c0b3ee36ee8b0996a0
+             9d5adf885489878
+shared_secret = 5fb63f966835f32562d6c3bc94871f5911dec46120827611
+                2dafb74d083c491e
 ~~~
 
 ~~~
@@ -2836,20 +2836,20 @@ encapsulation_key = da2020c3757b1fd29fcc785aa999bfb9fb1ac97a1efa
                     cf80ab52cc66563dd02062695bb3223ec4163aca8c3f
                     3bd3a04d43284be0c3c09065dc305741099a50578228
                     d5e480b0b4eaff53ed5c441b045d40cf107477beeb65
-                    464dbb33ba8204eed3e2657e4e77785bafa23eb5ff53
-                    7e3fbc747b6fff2bb8adb2fe0f4b790097f85d4da3e2
-                    52de3ee068ac3c61d3eaae8585377f539b894462178f
-                    399cc673b645df5193a70442206d10f8be2229770ece
-                    52cf7ac559de87e38fa44e11596658
+                    464dbb33ba8204a2c85501e15f3c1494faae1b149d4b
+                    4c8d1395ece7839bb7b240d6f90f4cdbdf3b66572d37
+                    28a7a66fc987314b0335707c61fe5577ef03af73a7dd
+                    74eb53ee018684cd1947f35d9140147a4664316dd88e
+                    c42d31d7624d693c5f703616d77a26
 decapsulation_key = 02020202020202020202020202020202020202020202
                     02020202020202020202
 decapsulation_key_pq = 971619c09e6627cea855bbf7817dd36cdbf7d2de9
                        12d66aa2d94dd0da30c9ac1200fe81d6ea2b42928
                        de29420fb451103347536bb655a2bab5fbaba8a67
                        86fe9
-decapsulation_key_t = 96141896442e2dca19ab5f49cc2450f804fa3eb949
-                      7f879679274166881596f050146a740e57b208f385
-                      bd4a4544d482
+decapsulation_key_t = ced26f573ed13b9b16ea355f1c038c061cc9704f71
+                      db474a75c607c0024b62b94d8de40b35a357e6c751
+                      a2cd4acc1707
 ciphertext = dc29c7e08271fe62f2ddb83c28f8d2b9c9d921679c2db284a2d
              ab0dad7dffb16c6e28261d013b872f006cbaaaf683c60ae425e
              946d0b7bfd01ed9f181af60ed1fab63327869456446ef94dcd3
@@ -2911,13 +2911,13 @@ ciphertext = dc29c7e08271fe62f2ddb83c28f8d2b9c9d921679c2db284a2d
              508ccc2c475a8ec94646999444d9326ceacf92559427b33c68d
              cf7c7b5fa76866ac88803d1a9ebda8700afd31af16746d1efec
              44259a281875066f7e30fc9631da7c0ff98727f84418da3bb39
-             d3e63f03e8f3fd6dbe001fa9104e36e0b36bc7be4eb11f50c9b
-             88f5afbfb0022de2db3a8148dcc1f91575b55f47bedea0e916c
-             aca594e6f6bf709c634f8fc292d6c0b83b120d5f26f21682007
-             e17d25807dd9b42365550ee4954c5537e2d846ca833330bc465
-             fea5d7d6a5c5bf3
-shared_secret = 64a60015ced50f3972d4bb5cfb566f2a800056693945b309
-                abd0ddeee3c1062a
+             d3e63f03e8f3fd6dbe001fa910457d058c6ef63d9fc98856e32
+             c663712d855218fdb8bda612e563eba5b27150a70b1adce6001
+             55369ea5f31a2f92ac3c846b79046f3fd69595b438e99c23567
+             d62dc7325cc08ae8efced89a6b3683dd31d8df9af41a3b5cb8e
+             17e8dbbc26bf051
+shared_secret = a68a444ac5e81d7335c34092a146e32a387739d90675d580
+                b96cd5aa8bc71822
 ~~~
 
 ~~~
@@ -2998,20 +2998,20 @@ encapsulation_key = a7a3aa9b70890e37309eaa5b38333f8ca91ef7b72c01
                     0abd647e2d77157e8cc7ea2c901b3a873e5b017596a3
                     0f66606ed85e452437fad731186aa9acc4c508ad2a4f
                     246fcc0326ea60a0341c81a88c588e0fa10e146db47b
-                    f379320b4dd504621bdba7406b8a3238a2e65070ae95
-                    026f6bfc7d946e1530c334f92a50151a6e73b55a4567
-                    697045286ceb5bfc150519382c565868a75ada2db86b
-                    091661e0209b62470616819572f4580dcfc1b799f5c7
-                    e5cf37bcb9fad65a9bcdaf332e3663
+                    f379320b4dd504db07413a2e5730edd18db617971af2
+                    1e6c6d82e43c86fccefd5563ef10892037a873a2dd7a
+                    eef99c44f2efd2e9cd58e4b36b2fdbf5183bfd6c77e4
+                    3f4cb0ad65edc57eee9d29316c97d3c414bbca6431b2
+                    d267314b663f3e158f1521719680c1
 decapsulation_key = 03030303030303030303030303030303030303030303
                     03030303030303030303
 decapsulation_key_pq = 49b46321ef5a24c1c036750879c0ad29dd08607d4
                        89bd7eaa5869492759d994d875e0beaac3cf90df1
                        b3f1e0dd70357a5bafaec8a36fc2d9b72edf3f57f
                        9db20
-decapsulation_key_t = d20034c38088ae9e3338d75e1954dd00001bda6103
-                      6eabac6a3ee56339d37ce9dcadd9ac162a590a8432
-                      a230f06e0b11
+decapsulation_key_t = 9225b53da28fb38659ba4473425c7fa379fdfcbb28
+                      6f9a4f23cc577fb1dd0217092a62d8aac9fac282ca
+                      923246d1ee8c
 ciphertext = e6d40ddf8ba0b0a4a08042ab0a9c0915b51e330251fb8dfe8bb
              1bde64b387785de977142587424bb00533be0429643d77c8736
              ed8a1dcc6a8d8f6a5e5c1aaf619344eb42cb56d135b18c1eaaa
@@ -3073,13 +3073,13 @@ ciphertext = e6d40ddf8ba0b0a4a08042ab0a9c0915b51e330251fb8dfe8bb
              b22c3a4ad0601e84495765f7d8b48a7e4c421a881c21b5a7796
              4ce0e94e428ba8c4d4de25b644140cab513687dc242732f07c2
              f4773d8952cf1c66fb345331679bbbae98ff5162ff31e6253d7
-             1d26b054d5c7ab0fad20a2f0404b6f05e2da70b8a532584a456
-             1e870d472388e85868a5a9040342dc362b319bc554f1b99e3ef
-             29dd6d7b39df6ee9818eb4539eced50a45fe98cd5f5f786f1d2
-             832bbfe1b058b8e0dca415a90f99fa7aa33e5219aecff4f39fa
-             8b5c3edf699a9ff
-shared_secret = fc5e3871973b49b494090579634603099faf8f0bb022c4da
-                ba472cb771f1bac7
+             1d26b054d5c7ab0fad20a2f0404efc67b614085e5d4af5a67dc
+             cc4330656cb1c3b09032f976d65234ef105f90b7e3023fd2560
+             cf6247068003f4b4837a4618fa8924a5655b8d1e03a7c665daa
+             23f27e911b07ec551f3bd636c16e983084291b310194a21c74d
+             cee8ad71071a7f5
+shared_secret = 895277a4fa26e0ffbf3cda21481df6a2006ba41b541250a2
+                5fe0bce66aa67f5f
 ~~~
 
 ~~~
@@ -3160,20 +3160,20 @@ encapsulation_key = 27160bd008ab6864b35c32ceec05a51637cd44560833
                     1682f91f75f3173bd072171aa880b1a12470276826a5
                     bda028b23bba0708093ce795c4fa8f37c43cd70a2d06
                     a2a858ae4dbd792ad37fbb40c43d94064c5dc13597c5
-                    981a8bddf98e045825acf2447c53b568af3835c532fb
-                    0214aca9d4626da03f97563cfdcc97c4cc773e2e79c6
-                    0029468539d898913b7cedfe6179cdc1ab2b27170be8
-                    a352d83ce3cb78809392091fac41712d0ba2401e1093
-                    9d93d16c77b5a1be9e9b056a8944aa
+                    981a8bddf98e046172b0a7952fa33142a0e83bd21c7a
+                    3d726f3c6b34d77f08568b3af63d6f8759e510bf5db9
+                    e37eb701aa4ae18ad438d92f87f330ee3a976dc12132
+                    8eafa31bcca0ea618decb0078daeff425932d9f67905
+                    9a4a6a8dfa9d83cb577d6f7a010a61
 decapsulation_key = 04040404040404040404040404040404040404040404
                     04040404040404040404
 decapsulation_key_pq = 79f1b2ce3b601ebf5ba31006e5a8e4c86cd58148c
                        75a89173711aead9accf09f158d0facb085bf624b
                        4de5a388fab8e60419b04710475367a0fa9c1397c
                        96d61
-decapsulation_key_t = 432eab0f3a8eeb77c6b0000b9292c6e163914078c9
-                      4a161829fcfb9bb3447393f62bde9a0b539df13d28
-                      c280b521fd1b
+decapsulation_key_t = 207ac5b1e88f19f3346463e6ffc294e6a6c60780cd
+                      bf4217785d744137c492ca126979c1f997158c61f1
+                      e8b07876d73d
 ciphertext = 94bb545f2e6e3baf2b0a9bfe14dfe38c34d73d7a2512ae51b8e
              1c92b3e335aeee4b9189567877bf56c6073b81f3f6d35c1c11a
              4925c4abce2da026b67ba02b2edcfe6454165ee103225987d46
@@ -3235,13 +3235,13 @@ ciphertext = 94bb545f2e6e3baf2b0a9bfe14dfe38c34d73d7a2512ae51b8e
              a64966aa43a93b7b0524b1058b01d7281d43ed038d1a95139e2
              80546e3123011b9d766d6685f9b5b93d8e927663a09634f38ad
              b3f16c7c2c63992983ca5a4fcaf8c240d194f87567cfb51daca
-             300b6c7bf21ad968b15dc1465040ad9fd3e2cfa1c805fed13a5
-             5a17e9c5922adb096d5b253299024718b53d3bf0c98bfdc0a7b
-             4a88c321600ddf539ac791808fdf8b189c8ad00dc5397814d33
-             0521c1e357f39b9c60867b78895038ef2468175040231cdee02
-             250b2dabb6f6ff5
-shared_secret = c3f7adc77f966a24f642197c478583b6eb8c2fe3fab19809
-                25b628b9ed5ffeef
+             300b6c7bf21ad968b15dc146504a0a7b0eea9a7be9f22e41092
+             aedbfd9c37ef8a666949cf7f58571934f7ed99d70768196e3f0
+             4f16c71a7066d93a0acc74e6360167e6a9b7fd09223103ef160
+             375e6b0d4d5008ea6719233479a7a329a4dd07e53a3019d5c03
+             875f3506dff81ba
+shared_secret = 88dd25eb778fdc1a86586ab599c1892c46865a19f8b00a2f
+                a20786502d846ec8
 ~~~
 
 ~~~
@@ -3322,20 +3322,20 @@ encapsulation_key = 5b91a689d96b5c8330d76361fbbaa995e78b4c5229ab
                     5423c57c597701770031fa2c8d5d4413f8f15cb615b1
                     5f936a93d61f8ad971c68cb4d7b239ca53a5eff8b3d9
                     9488032e03682ff7c9c54af9d21b77d559c7fa678a94
-                    87d60781bd1004f92f4a2fb94044ebc13e4afff556e8
-                    3312d782870ac897002110583502b4c062955262c9ed
-                    bf352a49bf3247a5144186d78d3b28fbd76413278744
-                    4fa933c565091883535c7eb9b8daab2638fafccd40c4
-                    9de6050e28446c1cded052f676a243
+                    87d60781bd1004a25efa2dac1d9ee697d4f709202d2a
+                    c3f4e202d433a8bb7734553250384216c570310210c6
+                    63c2c07ae28159f94c6c644679b95b93c923cf38960d
+                    6c1e4a9736337a95f0cc5bc787c7e56c80b1a60e7f71
+                    2a6879044fb9c79571bcd42aee9c05
 decapsulation_key = 05050505050505050505050505050505050505050505
                     05050505050505050505
 decapsulation_key_pq = 749fe3a6fc429b2369d9e8191f72d4fd3b292f2f1
                        22312bfaf4b6a90f1600c4670ebea7aec851d89f0
                        095c61a2caffb37f1ba7f21dd514b0e20006969d4
                        85ca9
-decapsulation_key_t = 730def4e090b60c056e1a9b653f479af7398bea957
-                      71054ab4f455c9a86d7e498e80d0832a48d7dd46a5
-                      b7a168b80a04
+decapsulation_key_t = 0d55a8244611b1a4bec9c9a8724f2a0d9845cfd95c
+                      eaee8c59c31281f8a34a85474645166835239a7c5a
+                      99dfb428daca
 ciphertext = 913ebdd7649538471b99c731ad2351ab626b20bd6d9a4bf713e
              6669c80f750d8b1277b3f22ec2e7a73c5fd422327ee91bc5ad7
              046460bd27f6c10dc4d5e9688c871b4aeaee4051dcfe085a1b8
@@ -3397,13 +3397,13 @@ ciphertext = 913ebdd7649538471b99c731ad2351ab626b20bd6d9a4bf713e
              35f91951960dc256b418d78b3dded73591bd07bae1c620d3b94
              125020c9bd6b0eeb0cc493858f7a83765a40e94ae875807720b
              e76a35bb5e1784c09090efb4dac017dcd80f3445aacc24053bd
-             b6d550fa85e23710b8a471dfb0490f44dcc658982c31b1e161f
-             db5abe572bfee732c8c1ea15d0eb993387e604ce6ddb7f5456c
-             0811bb60555ff065939a2587a42b5184449fb2795853647a62b
-             002f4b5c791869a9df2cb91fe757eb2c84299819332193e9465
-             ffa0af6b6948fa5
-shared_secret = a75ad7dfa8fdd4756fe5c0bdcf287e258562c5b3b394bfd9
-                49231966dcac02df
+             b6d550fa85e23710b8a471dfb04f63199041fcdf5aeeea6b3df
+             111f46d6fb44505f0f91791af9a76748af374993e9165b79751
+             76a14f23dbac4cfe89508c0be35fbe960f185d91e7ade3eac6c
+             6633124af65787830950d637b60515886d7c07c89cf7a25a182
+             e6eb62e18b7db2c
+shared_secret = c2fb6b2a0966ce7d0d13f384a9f12c0af1f34ec20e6ce1b5
+                948cd65d6f290208
 ~~~
 
 ~~~
@@ -3484,20 +3484,20 @@ encapsulation_key = e6db2e7d848e7c8c6ed67c3e8304ac26d3214d361a30
                     3d09180d0bdc944ee37ab0e83d39d5802cd20e21c8cc
                     ab7033320cadc2104e29bc4d1612a38638cd39f299a0
                     b95caafe5fc95956d82859b1f37ce95d3fb88d024413
-                    7561cd922cc4046f4356c2e3e6e9aaf6243a71de6c76
-                    f1c63106efae0a85abc53039d3b5d9a8e32ee03fb7ab
-                    b085f9c304b8405192ce3c9508e104def48d030e57e6
-                    cc3ec1eafa408dec210645a6243de6a6c4f593c29fce
-                    358ba48539929ef3c584e5ca42af8f
+                    7561cd922cc404eefa1b98a13d85a7990422c9689996
+                    c16dec33e209ab3cbe6061687ffe2f17a045e02f9084
+                    6fcef38dcb2c53ed79f09ce2d325555803eb578d88ce
+                    0191a6f8b39691f3330ba4628f9537787fa297412acf
+                    e29fb7f0414466eab632d5a60d7371
 decapsulation_key = 06060606060606060606060606060606060606060606
                     06060606060606060606
 decapsulation_key_pq = f7d6c6a46a9c534d6ee0532938a99f0c450da4935
                        e2953c4daea5d5b0a59ea69c700a40817fdf445dd
                        5b73ed69a557afa27839191b8e71214ef9ef97e9d
                        9bb99
-decapsulation_key_t = 0a925a53f7ceaaa373f3f8ecf9c2d9eaeb351eaae4
-                      dddecbd7eb180b5432306e440b31473c870419efd1
-                      69d9b1df4019
+decapsulation_key_t = 3609b04adeecf0a26563f17f516943af219c44bd27
+                      b292f411586331abae7edb9efd1473ffd853bb97ae
+                      ca3c71d63d74
 ciphertext = aa5a25b8315b9e6c940207124c6f2ceb59a295b7683fd6762d9
              1b7ac37f593fffd172954d708d937d99801708a7c9ab15d5fae
              5111ff6584c845a405376bafd33cfbb120247e010b9e82a2eb5
@@ -3559,13 +3559,13 @@ ciphertext = aa5a25b8315b9e6c940207124c6f2ceb59a295b7683fd6762d9
              45d9a9621b126d7c0576cd48e081b28727484dc4f135257013f
              3106cd8d3e1ae8cec97f8360922c2cb6c929ab81e20ae1505db
              a6d5178325640ebcaf0c6ab8ef74740f72a070c7bb548487a89
-             fbecbeabf67e02e2679e3c5e50455914a6caba74acdc6697c2f
-             4c089984587a729fdd6aee5bf96bf2c523beea2eabef56675c5
-             05e2cb191ed3428379eee81be9797e045622bfc163fdf6f4d4c
-             c72784e2a47f1804db75d94a278a63952c7e310820983d3fcb1
-             18aa0f69567e41a
-shared_secret = 8f81b7d72b0c023dbe66df377cfaed177c7516a06650aafe
-                c6046410dd0da9b0
+             fbecbeabf67e02e2679e3c5e504e84c533b2c0f8d8c96439cb3
+             3720ca3119059340bf4e856da449db2b8aa2f84fc414389a223
+             34f38650b666a62dda41b525bf612da9a12ada121c5e3e9d9ad
+             9d0ef792e425527e1a435a9b449f6d55aa9b91b6273de8cacd5
+             5f03ffb7f212694
+shared_secret = ded94d9715d2387091b34b98f044f63494700248134d5a70
+                3c873a0a33648728
 ~~~
 
 ~~~
@@ -3646,20 +3646,20 @@ encapsulation_key = 36f2b5d9481ba9714e75c63de35c4d847ab513d440e0
                     6106a0aff085cdf6e73d837941e823ac064424e388b0
                     2473096c8a8d6c816a9311a5ef68897fc92cbe922749
                     dd602e7ccd9a5faff76e5f193bfc19d784de0c826d9e
-                    b5b1585ce28204d0fe95ac293d3aacd0dc58f6fc9d80
-                    1516045da004311ca5a20587611c5c4a513c4c702981
-                    b88f3de97bf00bfdf6138bd6ed1a11d3c0d2df7b7b9e
-                    bed10ffbb85db1be4abf5e9a62de86dd46530d6a7478
-                    fb6805fbd32d4495530ba393d42801
+                    b5b1585ce28204c669f0af4f999b09195c3f0fdef523
+                    f283bd0aecbc40f1693f72684470b5dc8cf431651715
+                    d1a622c1795c9b7aab9f67a88c2c18609bf44fbcb266
+                    48685d33ba14ab8e83d0e5281a25f0b64002a2845836
+                    61ca68ea769fc40e3884623e79ba62
 decapsulation_key = 07070707070707070707070707070707070707070707
                     07070707070707070707
 decapsulation_key_pq = d7b4cf68d3f1b711924ccded71a241faf8162f7ef
                        6ce748370a10e86b94befc198683377946eb96641
                        eebf10062c6dde3a010a09b2ceb1145210a9c17ee
                        fc5b7
-decapsulation_key_t = 19d62650372cc18fd0109cd6394d638ebeb5f4cae8
-                      36ca4aa56825e9056e3ad5b950e3d963388feef1f5
-                      d26aad4b6a3e
+decapsulation_key_t = bd193d8430ce47aea878a1f907d8cbc70586d21e5f
+                      62707a4b3797a47dda3bc64345f841b9b0c275e4c8
+                      acfbde714598
 ciphertext = 4dc3b02448f339df1362f71a0929acbdfb2a0425f54adc2f98a
              62f468dfe9f756e898689ffc2684d66e00b15e67d85cbfd059e
              f9f5f72743dfdaaa99f0668ae422b41bf76584a5bd2fbabf699
@@ -3721,13 +3721,13 @@ ciphertext = 4dc3b02448f339df1362f71a0929acbdfb2a0425f54adc2f98a
              f220b6ac9245a063676d3f9d0d3b844d6164fa23dd7cd8c60f8
              0fc5b5e3454ed7748c65b4cf3db68384529251cd68e2dbdb302
              0e8d73e212f057f2fbb146a845af750fc2fe2a7e26f2e47dbf0
-             c2968712074ae8534c356728f04ecb409f3bf877d3fda4ab6cc
-             03ef31cd88d3804c75fcbd3ade2e41e99d0e0400c563187cb0a
-             d529a1341d48e54d2f5aa141e925fe47cc85329490de157d7cb
-             d77c9216fdfe4e8dc03c3b29966d08237a9db8222fe4bfd74b9
-             2d221d80a4aaf59
-shared_secret = 0e5a2eb3ae0f3af82978e6a71b5e2a0830850af49d877a0d
-                eec5144061ce44f0
+             c2968712074ae8534c356728f046f4c451e1e410b62bcae25c5
+             7373cb1e2cab9da13597778c8d4646feefecfea72872d087af8
+             466b28a274f81bdadeef9453de60c2d63e6975d907bf33fa81f
+             471b88fbffdbc1f968c5b9cc7c7597ae263d1835c54b32235a4
+             a43ad5ba42d7da5
+shared_secret = dac0423b247de409d9d437948a45cf61249732ddfc40fb88
+                55aa4657423dd270
 ~~~
 
 ~~~
@@ -3808,20 +3808,20 @@ encapsulation_key = 438844d7cbc33abcc0c58337f8e8c084c0795812ba66
                     7bfd3796f138616cc3a5d163071a63a83da2a8fbd7c0
                     f020565e46b3c6182fc21462abb7605f387ccaa15c5a
                     d115d428a8f75faf9577f754b4872cc55aa3f67683ac
-                    6830636f25cf04c77e9f4dd5fa8af50d958361b98902
-                    ee569f7c67efdd4b15aef42b7b018872346ae3d0d4f2
-                    af556401d3142b85233cf6f6a118b60c9317edf49288
-                    1d1f2b651e057f202f662a54f7044ffa61b781f8c35f
-                    ff2e86267ff0b8525ac13e4bf4a12e
+                    6830636f25cf0477ffa6482547fb8b0cbc9eea067c1f
+                    15de10468856587d3c3cae0846241b0c3ef15ca4e7de
+                    80ad231d050e734dca6599e31289de8b84cb9ce82711
+                    50c0397ebceb1f65b8da069d95a56695bd7d8af7ee84
+                    162638ec682be0ae188c64e92dfc5c
 decapsulation_key = 08080808080808080808080808080808080808080808
                     08080808080808080808
 decapsulation_key_pq = 08f68b3e03568d1e99c5c2167cf41dba4a6077557
                        4d21a9c79414bf1fb67a547e91d5f36267ef061cf
                        681cbe41b9cb15c17ee52a3579a51c20397ba3bda
                        5ea72
-decapsulation_key_t = 76a574362e7f03f27cc6f4288e046d753df47649c0
-                      07741468fc4d252745150b91c380caeaecaf12cb03
-                      c320bd3463bd
+decapsulation_key_t = 3481c34fc5aac9c26912755797b92aa07decfdccce
+                      dbcd21744443847ec1a39f8126c99b412a17e3dfc8
+                      a609c2caafda
 ciphertext = 4aaedad0befe99ae3e9d21c745135279dbafa79e9935f328ecb
              b3258c6dc66557da90d2ada312b9b5b113b47f1dab9de69f14e
              6421d336d525bd4098288854d6ea2e449af19d702cb5f22ce8d
@@ -3883,13 +3883,13 @@ ciphertext = 4aaedad0befe99ae3e9d21c745135279dbafa79e9935f328ecb
              9dfe1fbbcb3a67206aa22d221214603d4a9bb9f32e93b01b759
              5cee7156d939a0b63df1d89d4a603594314127f7c751bc28215
              ed5963045ba3e186e429cb08165fec5fab493a7c890e29279a3
-             265b9055cf605508f1681a3f904e68f85580d097533d64a56cf
-             c76d712e42729b87f4c28353d317eb8c157e2a920e2f350b473
-             87f86e8dc86a14e6e4cfbbc73f8c02d6fef675f6e74605203b6
-             70fe50f33a7b8bc670cbb6d0ced5ada15cf8e436e0e1a55c9eb
-             c67ce0a8fb93754
-shared_secret = 3fa279b00ab2798d2d70a2578ea2c76539cbea4bd86d1aa0
-                9e92bf0cc40e6626
+             265b9055cf605508f1681a3f90419c9fa3df90d9ffc0292a55b
+             7c4ac48ac22c67b850f4390d4463da81baa66ac2ada55610dbf
+             225e89a2c513c2ebdef5393901b4cc804849f4802f82c85f311
+             1dc021f13afa1e2aa16fe742058426f8e14462807be8e1fc49b
+             df4eaef85d2cc28
+shared_secret = 1e77d1eea42ce0b798224923caf7e99f1b96700437f62d7a
+                77c872e271b4803e
 ~~~
 
 ~~~
@@ -3970,20 +3970,20 @@ encapsulation_key = 831a957ee82bba8605154b0aab3c3d4b43b304050a95
                     7b830b5538723c046629cc913209cc9ebf24aee9083a
                     e883a98d04b27be8164801135f0cc37c2220295109f6
                     068201b721b549a15e0be0377089050bb02aaecefa9f
-                    e5c3207eaa050436a60b2e64e53c71ee75186bab64a4
-                    8919279b2b54453125fb735c0ca68e6292f6d9f4943a
-                    06c086ea570fd604cc99b906e282a752e1681bea526b
-                    a45e6c6d90edfcd90fb8a1c3a7b5d6d91cbf751fcf80
-                    59d1ab34a422cd5ae881969f40e065
+                    e5c3207eaa0504f76c14eced9c548a8fc6a681cfa6d3
+                    e708f9b2076511e6d8deeaf18f86cec5db59f46357c0
+                    a098ca910a91d8ff6faa52655559b105ba4ac4389af2
+                    7b99f0417329beb889fb227d407be6c6980c0c1e2088
+                    3d347e86aa2a99fe7212413ebe7432
 decapsulation_key = 09090909090909090909090909090909090909090909
                     09090909090909090909
 decapsulation_key_pq = e4c190b41d18fe33b5710819eb4a962a2a6af9cd2
                        663d9766a4896481dcfc8b89687089a9797cf2f69
                        d058df1f690441dbccf3faa91ead65b8d4dfadd6a
                        a4912
-decapsulation_key_t = 00ee28df5d8544c9ea9a79badcf995f43af90ef255
-                      b64b6ca0c8d194528f71529193c88c09fc62a4b432
-                      ef6314e1222c
+decapsulation_key_t = a0b2b34be938398cc2bd00ba02787128f97469a7b5
+                      8942dd78e43b74fd930e7dd781c6d7622fcea6ffe6
+                      360458fb474d
 ciphertext = aacb765d071dd63516706b226b20856e386e89bc8225d8b9235
              ea9e796ba9ab270f7376f22b2a1433d533ddca26a95a68597ba
              80fab3af861fa45be6e1bb58e1564ef6159b9f7c3c30588020e
@@ -4045,12 +4045,12 @@ ciphertext = aacb765d071dd63516706b226b20856e386e89bc8225d8b9235
              f447e81632d185d989f2cd67fb83323f6f5f59eefc63359d166
              8a4cb86b77faaad7aa487b7b1726418fa872869b0279c545880
              75a59f7952aba6836748c28fa0419a3fe3e9e9e0bc38cf09317
-             92e6cbc6c9f8c87f5d5ee6924048a871dea160c961093cb257c
-             1e1c3c4f7ee0f37304caba13d3eb6f03539c7b92a2eab2f4ac9
-             bc96ea7eced9db4885ef5a79517bd153037c7a5b719a2e71721
-             e95e8635464576e833114ded11f2304b549ed682dd8e1ff40f9
-             3e5dfa49ce9b19e
-shared_secret = 3722070676e89cc0c97613a0207dbd89222219920caf5e9a
-                8c6aa9d1e1a42bd5
+             92e6cbc6c9f8c87f5d5ee692404e1bf1df68b6a915ba04c9c4c
+             1d008321317022e46ebc1c0eab88047ac0ef0aca4dba7f7d601
+             88f002cf7f2ebea9f85f0dc3d5e20dd5028024c1bf862d3e3f5
+             41a2919baebd13e2fa00d399be2f09c9fef2b812895d1311b7d
+             e35a2d77497f437
+shared_secret = 558799187ba7722e599839f00840acc2865d6a78259655f1
+                045a531980beb8e8
 ~~~
 
